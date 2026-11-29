@@ -1,0 +1,47 @@
+{
+  "retrieved": "2026-11-29",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "name": "cli.csv",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_STES@DF_CLI,4.1/.M.LI+BCICP+CCICP.IX._Z.AA.IX._Z.H?dimensionAtObservation=AllDimensions&format=csvfile",
+      "bytes": 5865331,
+      "sha256": "8cfc6265b04ddd031d0f1293f392a58511640e887ef8f68021c5ca31a2f55a28",
+      "dataflow": "OECD.SDD.STES:DSD_STES@DF_CLI(4.1)",
+      "versionsListed": [
+        "4.0",
+        "4.1"
+      ],
+      "key": ".M.LI+BCICP+CCICP.IX._Z.AA.IX._Z.H",
+      "rows": 66350,
+      "latestCliMonth": "2026-10"
+    },
+    {
+      "name": "cli-structure.xml",
+      "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.STES/DSD_STES@DF_CLI/4.1?references=descendants",
+      "bytes": 1658888,
+      "sha256": "5438a0d4c968a65e032b2a2c6d341f09fff30119c3bd61fdec31967ea9c57936",
+      "dataflow": "OECD.SDD.STES:DSD_STES@DF_CLI(4.1)"
+    },
+    {
+      "name": "cli-editions.csv",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_STES_REVISIONS@DF_STES_REVISIONS,4.0/.M.LI_AA.IX._T.202511+202610+202611?dimensionAtObservation=AllDimensions&format=csvfilewithlabels&startPeriod=2024-10",
+      "bytes": 404019,
+      "sha256": "2311c4ca1ddbf95271fd1ca482b7346b7e1558ef1563175d7fcec79bbd9ef321",
+      "dataflow": "OECD.SDD.STES:DSD_STES_REVISIONS@DF_STES_REVISIONS(4.0)",
+      "editions": [
+        "202511",
+        "202610",
+        "202611"
+      ],
+      "rows": 1364
+    },
+    {
+      "name": "cli-methodology.pdf",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/methods/OECD-System-of-Composite-Leading-Indicators.pdf",
+      "bytes": 1236066,
+      "sha256": "96db6b14e5d5c5ea14600921aa095481c3e62b9d5e0fc7468010b1d3112f4e63",
+      "title": "OECD System of Composite Leading Indicators (April 2012)"
+    }
+  ]
+}
