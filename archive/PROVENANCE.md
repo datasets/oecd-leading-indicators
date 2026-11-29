@@ -2,6 +2,8 @@
 
 Retrieved 2026-11-29 by `scripts/fetch.mjs` from the OECD Data Explorer SDMX API (https://sdmx.oecd.org/public/rest/). No key is needed. Every request sends `User-Agent: datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)`; no personal details.
 
+The archived structure includes the annotation `NonProductionDataflow=true`. Its meaning for this dataflow has not been established; no conclusion about observation quality is inferred from it.
+
 ## What was fetched
 
 The dataflow was found by searching OECD's full dataflow list (`/dataflow/all/all/latest`) for the short-term economic statistics flows of `OECD.SDD.STES`: `DSD_STES@DF_CLI`, "Composite leading indicators". The script lists the versions of the dataflow and uses the highest (4.1; 4.0 and 4.1 were listed on 2026-11-29). It downloads only the monthly, amplitude adjusted, OECD harmonised index series of the three composite indicators, with key `.M.LI+BCICP+CCICP.IX._Z.AA.IX._Z.H` (dimensions REF_AREA, FREQ, MEASURE, UNIT_MEASURE, ACTIVITY, ADJUSTMENT, TRANSFORMATION, TIME_HORIZ, METHODOLOGY), as SDMX-CSV with codes, and the structure (dataflow, data structure, codelists, `references=descendants`).
@@ -29,7 +31,7 @@ OECD's CLI web page (https://www.oecd.org/en/data/datasets/oecd-composite-leadin
 
 ## What the build does
 
-`scripts/build.mjs` reads the code columns by name, checks that every fixed dimension has the value above, and pivots the three measures into columns, one row per area and month, copying values unchanged. Area names come from OECD's `CL_AREA` codelist. Zone aggregates are a hand-written list (A5M, EA19, EA20, EU, G20, G4E, G7, NAFTA, OECD, OECDE, OECDXEA); any other code must be a three-letter country code in the codelist. It stops on a duplicate, a non-numeric value or one outside 50-150, or if the CLI series do not all end in the same month. For the editions file it checks the fixed dimensions, that each edition ends in the month before the edition, and that the current edition (202611) equals the main file to OECD's 2 decimals (550 values compared).
+`scripts/build.mjs` reads the code columns by name, checks that every fixed dimension has the value above, and pivots the three measures into columns, one row per area and month, copying values unchanged. Area names come from OECD's `CL_AREA` codelist. Zone aggregates are a hand-written list (A5M, EA19, EA20, EU, G20, G4E, G7, NAFTA, OECD, OECDE, OECDXEA); any other code must be a three-letter country code in the codelist. It stops on a duplicate, a non-numeric value or one outside 50-150, or if the CLI series do not all end in the same month. For the editions file it checks the fixed dimensions, that each edition ends in the month before the edition, and that the 550 overlapping November 2026 edition (202611) values differ from the main file by at most 0.005 index points.
 
 ## Terms of use
 

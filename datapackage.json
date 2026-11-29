@@ -1,7 +1,7 @@
 {
   "name": "oecd-leading-indicators",
   "title": "OECD Composite Leading Indicators and Business and Consumer Confidence",
-  "description": "OECD composite leading indicators (CLI), amplitude adjusted (100 = long-term trend), monthly, for 17 countries and 5 zone aggregates from the start of each series (1955 for the United States) to October 2026, with OECD's composite business confidence (46 countries, 9 aggregates) and consumer confidence (42 countries, 9 aggregates) indicators from the same OECD dataflow (OECD.SDD.STES:DSD_STES@DF_CLI) via the OECD Data Explorer API. OECD designs the CLI to signal turning points; the direction of movement matters more than the size. CLIs are recalculated each month and the latest months are provisional: a second table holds the CLI as first published in OECD's November 2025 and October 2026 editions and as published in November 2026. Values are OECD's, unchanged. Frozen snapshot of 29 November 2026. Source: OECD. Package licence: CC BY 4.0; see the licensing assessment in the README (Source and licence) and archive/PROVENANCE.md.",
+  "description": "OECD composite leading indicators (CLI), amplitude adjusted (100 = long-term trend), monthly, for 17 countries and 5 zone aggregates from the start of each series (1955 for the United States) to October 2026, with OECD's composite business confidence (46 countries, 9 aggregates) and consumer confidence (42 countries, 9 aggregates) indicators from the same OECD dataflow (OECD.SDD.STES:DSD_STES@DF_CLI) via the OECD Data Explorer API. OECD designs the CLI to signal turning points; the direction of movement matters more than the size. Earlier CLI values differ between the selected monthly editions: a second table contains the November 2025, October 2026 and November 2026 editions. Values are OECD's, unchanged. Frozen snapshot of 29 November 2026. Source: OECD. Package licence: CC BY 4.0; see the licensing assessment in the README (Source and licence) and archive/PROVENANCE.md.",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -50,9 +50,9 @@
           { "name": "area", "type": "string", "description": "Area name, from OECD's area codelist." },
           { "name": "area_type", "type": "string", "constraints": { "enum": ["country", "aggregate"] }, "description": "country, or aggregate for an OECD zone aggregate (for example G7, Euro area, OECD). Exclude aggregates when counting countries." },
           { "name": "date", "type": "date", "description": "Month, written as its first day (YYYY-MM-01)." },
-          { "name": "cli", "type": "number", "unit": "index, long-term trend = 100", "description": "Composite leading indicator (CLI), amplitude adjusted, OECD harmonised (MEASURE=LI, ADJUSTMENT=AA). Above 100: above its long-term trend. OECD: the main message is the increase or decrease, not the size of the change. The latest months are provisional and revised every month (see cli-editions). Empty where OECD has no CLI for the area (CLI covers 17 countries and 5 aggregates)." },
-          { "name": "bci", "type": "number", "unit": "index, centred on 100", "description": "Composite business confidence indicator, amplitude adjusted, OECD harmonised (MEASURE=BCICP, ADJUSTMENT=AA). Empty where OECD has no value." },
-          { "name": "cci", "type": "number", "unit": "index, centred on 100", "description": "Composite consumer confidence indicator, amplitude adjusted, OECD harmonised (MEASURE=CCICP, ADJUSTMENT=AA). Empty where OECD has no value." }
+          { "name": "cli", "type": "number", "unit": "index, long-term trend = 100", "description": "Composite leading indicator (CLI), amplitude adjusted, OECD harmonised (MEASURE=LI, ADJUSTMENT=AA). Above 100: above its long-term trend. OECD: the main message is the increase or decrease, not the size of the change. Earlier CLI values differ between the selected monthly editions (see cli-editions); recent values and counts can change with revisions. Empty where OECD has no CLI for the area (CLI covers 17 countries and 5 aggregates)." },
+          { "name": "bci", "type": "number", "unit": "index", "description": "Composite business confidence indicator, amplitude adjusted, OECD harmonised (MEASURE=BCICP, ADJUSTMENT=AA). Empty where OECD has no value." },
+          { "name": "cci", "type": "number", "unit": "index", "description": "Composite consumer confidence indicator, amplitude adjusted, OECD harmonised (MEASURE=CCICP, ADJUSTMENT=AA). Empty where OECD has no value." }
         ],
         "primaryKey": ["area_code", "date"]
       }
@@ -66,7 +66,7 @@
       "encoding": "utf-8",
       "schema": {
         "fields": [
-          { "name": "edition", "type": "string", "description": "OECD edition (YYYY-MM), the month in which the figures were published. Each edition's latest month is the month before the edition. 2026-11 is the edition in leading-indicators.csv (to 2 decimals)." },
+          { "name": "edition", "type": "string", "description": "OECD edition (YYYY-MM), the month in which the figures were published. Each edition's latest month is the month before the edition. 2026-11 is the edition in leading-indicators.csv. The 550 overlapping November 2026 edition values differ from the main file by at most 0.005 index points." },
           { "name": "area_code", "type": "string", "description": "OECD reference area code (as in leading-indicators)." },
           { "name": "area", "type": "string", "description": "Area name, from OECD's area codelist." },
           { "name": "area_type", "type": "string", "constraints": { "enum": ["country", "aggregate"] }, "description": "country or aggregate." },

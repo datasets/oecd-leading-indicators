@@ -4,15 +4,15 @@ Dataset: https://datahub.io/core/oecd-leading-indicators
 
 ## One-liner
 
-OECD composite leading indicators for 17 countries and 5 zone aggregates, monthly from 1955 (US) to October 2026, plus OECD business and consumer confidence for over 40 countries, and the CLI as first published in earlier editions so you can see the revisions. Tidy CSVs, values unchanged from OECD.
+OECD composite leading indicators for 17 countries and 5 zone aggregates, monthly from 1955 (US) to October 2026, plus OECD business and consumer confidence for over 40 countries, and the CLI as published in three selected editions: November 2025, October 2026 and November 2026 so you can see the revisions. Tidy CSVs, values unchanged from OECD.
 
 ## Short post
 
-OECD's leading indicator was above 100 and rising in October 2026 for 8 of the 17 countries it covers, including the US, Germany, the UK and India. A year earlier it was 10 of 17 on today's figures, but 14 of 17 when October 2025 was first published. The latest months get revised. Monthly CSV since 1955: https://datahub.io/core/oecd-leading-indicators
+OECD's CLI was above 100 and higher than the preceding month for 8 of the 17 covered countries in October 2026. For October 2025, the count is 10 in the November 2026 snapshot, versus 14 in the November 2025 edition. This is our grouping, not an OECD phase classification; any positive change counts, including rises of approximately 0.026 points for the US and 0.025 for Canada. Counts can change with revisions. Monthly CLI histories start in 1955 for the US: https://datahub.io/core/oecd-leading-indicators
 
 ## Second angle
 
-How much do leading indicators move after first publication? In one month of revisions, OECD's September 2026 CLI went from 9 of 17 countries above 100 and rising to 7 of 17. Each OECD edition is in the dataset. https://datahub.io/core/oecd-leading-indicators
+How much do leading indicators change between editions? For September 2026, the number of countries with CLI above 100 and higher than the preceding month fell from 9 of 17 in the October 2026 edition to 7 in the November 2026 edition. The dataset includes those two editions and November 2025. This is our descriptive grouping, not an OECD phase classification. https://datahub.io/core/oecd-leading-indicators
 
 ## Numbers used
 
