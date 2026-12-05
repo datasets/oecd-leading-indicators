@@ -16,7 +16,7 @@ Two CSV files. Source: OECD. Package licence: CC BY 4.0; see Source and licence.
   - `cci`: composite consumer confidence, amplitude adjusted. 42 countries and 9 aggregates, from 1960 (US) or later.
 - `data/cli-editions.csv`: the CLI as published in three OECD monthly editions, November 2025 (to October 2025), October 2026 (to September 2026) and November 2026 (to October 2026, the edition in the main file), from October 2024 (1,364 rows). Use it to see how much the latest months change between editions.
 
-This is a snapshot of OECD's figures as retrieved on 29 November 2026 (the November 2026 edition); the data refreshes on a schedule (see Upkeep).
+This is a snapshot of OECD's figures as retrieved on 29 November 2026 (the November 2026 edition); updated monthly (see Upkeep).
 
 ## What the indicators are
 

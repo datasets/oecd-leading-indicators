@@ -36,7 +36,7 @@
     "refresh": "monthly",
     "workflow": ".github/workflows/update.yml"
   },
-  "status": "structured",
+  "status": "monitored",
   "resources": [
     {
       "path": "data/leading-indicators.csv",
