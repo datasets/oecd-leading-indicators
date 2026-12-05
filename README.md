@@ -16,7 +16,7 @@ Two CSV files. Source: OECD. Package licence: CC BY 4.0; see Source and licence.
   - `cci`: composite consumer confidence, amplitude adjusted. 42 countries and 9 aggregates, from 1960 (US) or later.
 - `data/cli-editions.csv`: the CLI as published in three OECD monthly editions, November 2025 (to October 2025), October 2026 (to September 2026) and November 2026 (to October 2026, the edition in the main file), from October 2024 (1,364 rows). Use it to see how much the latest months change between editions.
 
-This is a frozen snapshot of OECD's figures as retrieved on 29 November 2026 (the November 2026 edition). OECD's API has returned server errors to GitHub's automated runners before, so there is no scheduled refresh; `scripts/fetch.mjs` and `scripts/build.mjs` rebuild it by hand from the current OECD data.
+This is a snapshot of OECD's figures as retrieved on 29 November 2026 (the November 2026 edition); the data refreshes on a schedule (see Upkeep).
 
 ## What the indicators are
 
@@ -41,3 +41,7 @@ The business and consumer confidence indicators are what OECD's dataflow descrip
 Source: OECD, Composite leading indicators, retrieved from the OECD Data Explorer API, https://sdmx.oecd.org/public/rest/ (dataflow `OECD.SDD.STES:DSD_STES@DF_CLI`, version 4.1, the highest listed; earlier editions from `OECD.SDD.STES:DSD_STES_REVISIONS@DF_STES_REVISIONS`, version 4.0). The same tables can be browsed at https://data-explorer.oecd.org/. OECD's methodology document, "OECD System of Composite Leading Indicators", is archived from its link in the dataflow description. `archive/PROVENANCE.md` lists the requests and checksums.
 
 Licence: Creative Commons Attribution 4.0 International (CC BY 4.0) is our licensing choice for this package, not a quotation of an explicit licence designation for this table. Our assessment is that OECD's data terms permit redistribution and adaptation with attribution: https://www.oecd.org/en/about/terms-conditions.html. Please cite: OECD (2026), Composite leading indicators, https://sdmx.oecd.org/public/rest/ (accessed 2026-11-29). This dataset is a reformatting of OECD's tables and is not an official OECD product.
+
+## Upkeep
+
+Living: a GitHub Actions workflow (`.github/workflows/update.yml`) re-fetches the source every month (17th) and rebuilds `data/`. Source endpoint: dataflows `OECD.SDD.STES:DSD_STES@DF_CLI` and `DSD_STES_REVISIONS@DF_STES_REVISIONS` (the editions file) on the OECD Data Explorer SDMX API (`https://sdmx.oecd.org/public/rest/`, no key). The fetch uses curl, waits 15 seconds between requests and retries when OECD answers 429 or 500. If the data changed, the workflow pushes a `refresh/<date>` branch and opens an issue rather than committing to main, because this README and the view descriptions quote dated figures: update them, fact-check any changed headline number, then merge. The build stops if the structure or the numbers stop making sense. To refresh by hand, run `node scripts/fetch.mjs` and `node scripts/build.mjs`.
