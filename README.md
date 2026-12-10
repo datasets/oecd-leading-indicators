@@ -1,3 +1,7 @@
+Monthly OECD composite leading, business confidence and consumer confidence indicators, through October 2026. CLI values are centred on the long-term trend and signal turning points. Historical values are revised; selected past editions are retained separately.
+
+## Coverage and sources
+
 OECD's composite leading indicators (CLI), the OECD's monthly signal of turning points in economic activity, for 17 countries and 5 zone aggregates. Each series runs from its start (1955 for the United States) to October 2026. OECD's composite business confidence and consumer confidence indicators come from the same OECD table. All values are OECD's, unchanged, in two tidy CSVs.
 
 ## What stands out
