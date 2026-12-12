@@ -1,7 +1,7 @@
 {
   "name": "oecd-leading-indicators",
-  "title": "OECD Leading Indicators and Business and Consumer Confidence",
-  "description": "Monthly OECD composite leading, business confidence and consumer confidence indicators, through October 2026. CLI values are centred on the long-term trend and signal turning points. Historical values are revised; selected past editions are retained separately.",
+  "title": "Economic Leading Indicators and Business and Consumer Confidence (OECD)",
+  "description": "The OECD's leading indicator for China has fallen to its lowest since 2020, pointing to slower growth ahead, while the G7's points to growth above trend. Monthly leading indicators and business and consumer confidence for OECD countries and major economies, from the OECD.",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -81,27 +81,108 @@
   "views": [
     {
       "name": "cli-chart",
-      "title": "OECD composite leading indicator, G7, United States, China and Germany, 2000-2026 (100 = long-term trend)",
-      "resources": ["leading-indicators"],
+      "title": "China's leading indicator has fallen to its lowest since 2020",
+      "resources": [
+        "leading-indicators"
+      ],
       "specType": "vega-lite",
       "spec": {
         "width": "container",
         "height": 340,
         "transform": [
-          { "filter": "datum.cli != null && datum.cli !== '' && year(datum.date) >= 2000 && indexof(['G7','USA','CHN','DEU'], datum.area_code) >= 0" }
+          {
+            "filter": "datum.cli != null && datum.cli !== '' && year(datum.date) >= 2000 && (datum.area_code == 'G7' || datum.area_code == 'CHN')"
+          },
+          {
+            "calculate": "datum.area_code == 'CHN' ? 'China' : 'G7'",
+            "as": "Area"
+          }
         ],
-        "mark": { "type": "line", "strokeWidth": 1.5 },
-        "encoding": {
-          "x": { "field": "date", "type": "temporal", "axis": { "title": null } },
-          "y": { "field": "cli", "type": "quantitative", "scale": { "zero": false }, "axis": { "title": "CLI, amplitude adjusted (100 = long-term trend)" } },
-          "color": { "field": "area", "type": "nominal", "title": null },
-          "tooltip": [
-            { "field": "date", "type": "temporal", "format": "%b %Y" },
-            { "field": "area", "type": "nominal" },
-            { "field": "cli", "type": "quantitative", "format": ".2f" }
-          ]
-        }
-      }
+        "layer": [
+          {
+            "mark": {
+              "type": "rule",
+              "color": "#8b929d",
+              "strokeDash": [
+                4,
+                4
+              ]
+            },
+            "encoding": {
+              "y": {
+                "datum": 100
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2
+            },
+            "encoding": {
+              "x": {
+                "field": "date",
+                "type": "temporal",
+                "axis": {
+                  "title": null,
+                  "format": "%Y",
+                  "tickCount": {
+                    "interval": "year",
+                    "step": 2
+                  }
+                }
+              },
+              "y": {
+                "field": "cli",
+                "type": "quantitative",
+                "scale": {
+                  "zero": false
+                },
+                "axis": {
+                  "title": "Leading indicator (100 = long-term trend)"
+                }
+              },
+              "color": {
+                "field": "Area",
+                "type": "nominal",
+                "scale": {
+                  "domain": [
+                    "China",
+                    "G7"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                },
+                "legend": {
+                  "title": null,
+                  "orient": "top-left"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "date",
+                  "type": "temporal",
+                  "format": "%b %Y",
+                  "title": "Month"
+                },
+                {
+                  "field": "Area",
+                  "type": "nominal"
+                },
+                {
+                  "field": "cli",
+                  "type": "quantitative",
+                  "format": ".1f",
+                  "title": "Leading indicator"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "description": "OECD composite leading indicator, monthly. 100 is the long-term trend: above it points to growth above trend in the coming months, below it to slower growth."
     }
   ]
 }

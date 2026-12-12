@@ -1,4 +1,4 @@
-Monthly OECD composite leading, business confidence and consumer confidence indicators, through October 2026. CLI values are centred on the long-term trend and signal turning points. Historical values are revised; selected past editions are retained separately.
+The OECD's leading indicator for China has fallen to its lowest since 2020, pointing to slower growth ahead, while the G7's points to growth above trend. Monthly leading indicators and business and consumer confidence for OECD countries and major economies, from the OECD.
 
 ## Coverage and sources
 
