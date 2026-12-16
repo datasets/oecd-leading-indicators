@@ -182,7 +182,7 @@
           }
         ]
       },
-      "description": "OECD composite leading indicator, monthly. 100 is the long-term trend: above it points to growth above trend in the coming months, below it to slower growth."
+      "description": "OECD composite leading indicator, monthly. 100 is the long-term trend: above or below 100 signals activity above or below trend in the coming months; the direction of movement signals momentum."
     }
   ]
 }
