@@ -1,38 +1,38 @@
 {
-  "retrieved": "2026-12-05",
+  "retrieved": "2026-12-17",
   "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
   "files": [
     {
       "name": "cli.csv",
       "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_STES@DF_CLI,4.1/.M.LI+BCICP+CCICP.IX._Z.AA.IX._Z.H?dimensionAtObservation=AllDimensions&format=csvfile",
-      "bytes": 5865331,
-      "sha256": "8cfc6265b04ddd031d0f1293f392a58511640e887ef8f68021c5ca31a2f55a28",
+      "bytes": 5876398,
+      "sha256": "2cb9d8c1c284bafe7552a7b0b5274b2fc281dc28bdd653ca2369a049e63c14a3",
       "dataflow": "OECD.SDD.STES:DSD_STES@DF_CLI(4.1)",
       "versionsListed": [
         "4.0",
         "4.1"
       ],
       "key": ".M.LI+BCICP+CCICP.IX._Z.AA.IX._Z.H",
-      "rows": 66350,
-      "latestCliMonth": "2026-10"
+      "rows": 66473,
+      "latestCliMonth": "2026-11"
     },
     {
       "name": "cli-structure.xml",
       "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.STES/DSD_STES@DF_CLI/4.1?references=descendants",
-      "bytes": 1658890,
-      "sha256": "eb50bf4cafed89dfec4a75643d51010c1b1b9497e7e44a7a3f5bdd7a15a37dc8",
+      "bytes": 1658889,
+      "sha256": "c8a1679f88246fbbb06f5289ac587d8d191eba821ac5f5bafba8f8701a0a6b3e",
       "dataflow": "OECD.SDD.STES:DSD_STES@DF_CLI(4.1)"
     },
     {
       "name": "cli-editions.csv",
-      "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_STES_REVISIONS@DF_STES_REVISIONS,4.0/.M.LI_AA.IX._T.202511+202610+202611?dimensionAtObservation=AllDimensions&format=csvfilewithlabels&startPeriod=2024-10",
-      "bytes": 404019,
-      "sha256": "2311c4ca1ddbf95271fd1ca482b7346b7e1558ef1563175d7fcec79bbd9ef321",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_STES_REVISIONS@DF_STES_REVISIONS,4.0/.M.LI_AA.IX._T.202512+202611+202612?dimensionAtObservation=AllDimensions&format=csvfilewithlabels&startPeriod=2024-11",
+      "bytes": 404654,
+      "sha256": "5e18f3e91f4070231f0d024772f55bcf81b1c0be371baa2163a13574f166f4be",
       "dataflow": "OECD.SDD.STES:DSD_STES_REVISIONS@DF_STES_REVISIONS(4.0)",
       "editions": [
-        "202511",
-        "202610",
-        "202611"
+        "202512",
+        "202611",
+        "202612"
       ],
       "rows": 1364
     },
