@@ -1,7 +1,7 @@
 {
   "name": "oecd-leading-indicators",
   "title": "Economic Leading Indicators and Business and Consumer Confidence (OECD)",
-  "description": "The OECD's leading indicator for China has fallen to its lowest since 2020, pointing to slower growth ahead, while the G7's points to growth above trend. Monthly leading indicators and business and consumer confidence for OECD countries and major economies, from the OECD.",
+  "description": "China’s OECD composite leading indicator fell to 96.49 in November 2026, its lowest reading since May 2020. The G7 index held near 100.82. This dataset tracks monthly leading indicators and business and consumer confidence across OECD countries and other major economies.",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -61,17 +61,17 @@
     {
       "path": "data/cli-editions.csv",
       "name": "cli-editions",
-      "title": "OECD composite leading indicator as published in three monthly editions (November 2025, October 2026, November 2026)",
+      "title": "OECD composite leading indicator as published in three monthly editions (December 2025, November 2026, December 2026)",
       "mediatype": "text/csv",
       "format": "csv",
       "encoding": "utf-8",
       "schema": {
         "fields": [
-          { "name": "edition", "type": "string", "description": "OECD edition (YYYY-MM), the month in which the figures were published. Each edition's latest month is the month before the edition. 2026-11 is the edition in leading-indicators.csv. The 550 overlapping November 2026 edition values differ from the main file by at most 0.005 index points." },
+          { "name": "edition", "type": "string", "description": "OECD edition (YYYY-MM), the month in which the figures were published. Each edition's latest month is the month before the edition. 2026-12 is the edition in leading-indicators.csv. The 550 overlapping December 2026 edition values differ from the main file by at most 0.005 index points." },
           { "name": "area_code", "type": "string", "description": "OECD reference area code (as in leading-indicators)." },
           { "name": "area", "type": "string", "description": "Area name, from OECD's area codelist." },
           { "name": "area_type", "type": "string", "constraints": { "enum": ["country", "aggregate"] }, "description": "country or aggregate." },
-          { "name": "date", "type": "date", "description": "Month the value refers to (YYYY-MM-01). Covers the 13 months to the edition's latest month for 2025-11, and the 24 or 25 months from October 2024 for the 2026 editions." },
+          { "name": "date", "type": "date", "description": "Month the value refers to (YYYY-MM-01). Covers the 13 months to the edition's latest month for 2025-12, and the 24 or 25 months from November 2024 for 2026-11 and 2026-12 respectively." },
           { "name": "cli", "type": "number", "unit": "index, long-term trend = 100", "description": "Composite leading indicator, amplitude adjusted, as published in that edition (OECD revisions dataflow, MEASURE=LI_AA), rounded by OECD to 2 decimals." }
         ],
         "primaryKey": ["edition", "area_code", "date"]
@@ -81,7 +81,7 @@
   "views": [
     {
       "name": "cli-chart",
-      "title": "China's leading indicator has fallen to its lowest since 2020",
+      "title": "In November 2026, China’s leading indicator hit its lowest level since May 2020",
       "resources": [
         "leading-indicators"
       ],
@@ -182,7 +182,7 @@
           }
         ]
       },
-      "description": "OECD composite leading indicator, monthly. 100 is the long-term trend: above or below 100 signals activity above or below trend in the coming months; the direction of movement signals momentum."
+      "description": "Monthly OECD composite leading indicators for China and the G7. The dashed line marks the long-term trend of 100. From October to November 2026, China’s index fell from 96.91 to 96.49 while the G7 index stayed near 100.82. Recent readings can be revised."
     }
   ]
 }
