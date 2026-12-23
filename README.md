@@ -1,26 +1,30 @@
-The OECD's leading indicator for China has fallen to its lowest since 2020, pointing to slower growth ahead, while the G7's points to growth above trend. Monthly leading indicators and business and consumer confidence for OECD countries and major economies, from the OECD.
+The OECD's leading indicator for China has fallen to its lowest since 2020, pointing to slower growth ahead, while the G7's points to activity above its long-term trend. Monthly leading indicators and business and consumer confidence for OECD countries and major economies, from the OECD.
 
 ## Coverage and sources
 
-OECD's composite leading indicators (CLI), the OECD's monthly signal of turning points in economic activity, for 17 countries and 5 zone aggregates. Each series runs from its start (1955 for the United States) to October 2026. OECD's composite business confidence and consumer confidence indicators come from the same OECD table. All values are OECD's, unchanged, in two tidy CSVs.
+OECD's composite leading indicators (CLI), the OECD's monthly signal of turning points in economic activity, for 17 countries and 5 zone aggregates. Each series runs from its start (1955 for the United States) to November 2026. OECD's composite business confidence and consumer confidence indicators come from the same OECD table. All values are OECD's, unchanged, in two tidy CSVs.
 
 ## What stands out
 
-In October 2026, the latest month, the CLI was above 100 and higher than in September for 8 of the 17 countries it covers: Brazil, Canada, France, Germany, India, Türkiye, the United Kingdom and the United States. In October 2025, on today's revised figures, the count was 10 of 17. Recent values and counts can change with revisions. For October 2025, in OECD's November 2025 edition, 14 of the 17 countries were above 100 and rising. September 2026 has already gone from 9 of 17 (October 2026 edition) to 7 of 17 (November 2026 edition) in one month. Many of the October 2026 moves are small: the US CLI rose by 0.026 points and Canada's by 0.025.
+China's indicator fell to 96.5 in November 2026, the latest month and its lowest reading since May 2020. It has dropped about 0.4 points a month since August. The G7's stands at 100.8, a little above its long-term trend and unchanged from October.
 
-"Above 100 and rising" is our descriptive grouping (CLI above its long-term trend, and higher than the month before), not an OECD phase classification. OECD says the CLI's main message is whether it is rising or falling, rather than the size of the change.
+Six of the 17 countries are above trend and still rising: France, Germany, India, Mexico, Türkiye and the United States. A year earlier it was 13 of 17 on today's revised figures (14 as first published).
+
+The latest months get revised. Last month's edition had 8 countries above trend and rising in October 2026; this month's has 6 for the same month.
+
+"Above trend and rising" is our descriptive grouping (CLI above its long-term trend, and higher than the month before), not an OECD phase classification. OECD says the CLI's main message is whether it is rising or falling, rather than the size of the change.
 
 ## Data
 
 Two CSV files. Source: OECD. Package licence: CC BY 4.0; see Source and licence.
 
-- `data/leading-indicators.csv`: one row per area and month (32,417 rows). Columns: `area_code`, `area`, `area_type` (`country` or `aggregate`), `date` (first day of the month), `cli`, `bci`, `cci`. A cell is empty where OECD has no value for that indicator.
-  - `cli`: composite leading indicator, amplitude adjusted (OECD's headline form), 100 = long-term trend. 17 countries (Australia, Brazil, Canada, China, France, Germany, India, Indonesia, Italy, Japan, Korea, Mexico, South Africa, Spain, Türkiye, the United Kingdom, the United States) and 5 aggregates (G7, G20, NAFTA, the major four European countries and the major five Asian economies). Starts range from 1955 (US, NAFTA) to 1994 (India, Indonesia). Every CLI series ends in October 2026.
+- `data/leading-indicators.csv`: one row per area and month (32,479 rows). Columns: `area_code`, `area`, `area_type` (`country` or `aggregate`), `date` (first day of the month), `cli`, `bci`, `cci`. A cell is empty where OECD has no value for that indicator.
+  - `cli`: composite leading indicator, amplitude adjusted (OECD's headline form), 100 = long-term trend. 17 countries (Australia, Brazil, Canada, China, France, Germany, India, Indonesia, Italy, Japan, Korea, Mexico, South Africa, Spain, Türkiye, the United Kingdom, the United States) and 5 aggregates (G7, G20, NAFTA, the major four European countries and the major five Asian economies). Starts range from 1955 (US, NAFTA) to 1994 (India, Indonesia). Every CLI series ends in November 2026.
   - `bci`: composite business confidence, amplitude adjusted. 46 countries and 9 aggregates, from 1950 (US) or later.
   - `cci`: composite consumer confidence, amplitude adjusted. 42 countries and 9 aggregates, from 1960 (US) or later.
-- `data/cli-editions.csv`: the CLI as published in three OECD monthly editions, November 2025 (to October 2025), October 2026 (to September 2026) and November 2026 (to October 2026, the edition in the main file), from October 2024 (1,364 rows). Use it to see how much the latest months change between editions.
+- `data/cli-editions.csv`: the CLI as published in three OECD monthly editions, December 2025 (to November 2025), November 2026 (to October 2026) and December 2026 (to November 2026, the edition in the main file), from November 2024 (1,364 rows). Use it to see how much the latest months change between editions.
 
-This is a snapshot of OECD's figures as retrieved on 29 November 2026 (the November 2026 edition); updated monthly (see Upkeep).
+This is a snapshot of OECD's figures as retrieved on 17 December 2026 (the December 2026 edition); updated monthly (see Upkeep).
 
 ## What the indicators are
 
@@ -36,16 +40,16 @@ The business and consumer confidence indicators are what OECD's dataflow descrip
 - **Turning points.** OECD's interpretation is limited to what is quoted above: the direction of movement matters, and turning points in activity have on average followed CLI turning points by about 4 to 8 months. This dataset does not date turning points or classify phases.
 - **Comparing indicators.** The archived metadata does not establish that levels are comparable across CLI, business confidence and consumer confidence. Do not interpret equal numerical values as equal economic conditions.
 - **Aggregates.** `area_type = aggregate` marks OECD zone aggregates (G7, G20, NAFTA, OECD, OECD Europe, OECD excluding the euro area, EU, Euro area 19 and 20, major four European, major five Asian). Leave them out when counting countries.
-- **Uneven ends for confidence.** Some confidence series end before October 2026: business confidence for Russia ends in January 2022 and consumer confidence in May 2023; the Euro area (19 countries) in January 2026; Estonia in April 2026; several others one to three months before October 2026.
+- **Uneven ends for confidence.** Some confidence series end before November 2026: business confidence for Russia ends in January 2022 and consumer confidence in May 2023; the Euro area (19 countries) in January 2026; business confidence for India in May 2026 and for Canada in July 2026; the others that stop early are one to three months behind.
 - **Precision.** Main-file values are as OECD's API returns them (up to 7 significant digits; OECD's metadata says 2 decimals for display). Edition values are rounded by OECD to 2 decimals. The counts in "What stands out" are the same at either precision.
 - **Other forms left out.** The OECD table also holds trend restored and normalised CLIs, 12-month growth rates and CLI component series. They are not included.
 
 ## Source and licence
 
-Source: OECD, Composite leading indicators, retrieved from the OECD Data Explorer API, https://sdmx.oecd.org/public/rest/ (dataflow `OECD.SDD.STES:DSD_STES@DF_CLI`, version 4.1, the highest listed; earlier editions from `OECD.SDD.STES:DSD_STES_REVISIONS@DF_STES_REVISIONS`, version 4.0). The same tables can be browsed at https://data-explorer.oecd.org/. OECD's methodology document, "OECD System of Composite Leading Indicators", is archived from its link in the dataflow description. `archive/PROVENANCE.md` lists the requests and checksums.
+Source: OECD, Composite leading indicators, retrieved from the OECD Data Explorer API, https://sdmx.oecd.org/public/rest/ (dataflow `OECD.SDD.STES:DSD_STES@DF_CLI`, version 4.1, the highest listed; earlier editions from `OECD.SDD.STES:DSD_STES_REVISIONS@DF_STES_REVISIONS`, version 4.0). The same tables can be browsed at https://data-explorer.oecd.org/. OECD's methodology document, "OECD System of Composite Leading Indicators", is archived from its link in the dataflow description. `archive/sources.json` lists the latest requests and checksums; `archive/PROVENANCE.md` describes the first ones, in November 2026.
 
-Licence: Creative Commons Attribution 4.0 International (CC BY 4.0) is our licensing choice for this package, not a quotation of an explicit licence designation for this table. Our assessment is that OECD's data terms permit redistribution and adaptation with attribution: https://www.oecd.org/en/about/terms-conditions.html. Please cite: OECD (2026), Composite leading indicators, https://sdmx.oecd.org/public/rest/ (accessed 2026-11-29). This dataset is a reformatting of OECD's tables and is not an official OECD product.
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0) is our licensing choice for this package, not a quotation of an explicit licence designation for this table. Our assessment is that OECD's data terms permit redistribution and adaptation with attribution: https://www.oecd.org/en/about/terms-conditions.html. Please cite: OECD (2026), Composite leading indicators, https://sdmx.oecd.org/public/rest/ (accessed 2026-12-17). This dataset is a reformatting of OECD's tables and is not an official OECD product.
 
 ## Upkeep
 
-Living: a GitHub Actions workflow (`.github/workflows/update.yml`) re-fetches the source every month (17th) and rebuilds `data/`. Source endpoint: dataflows `OECD.SDD.STES:DSD_STES@DF_CLI` and `DSD_STES_REVISIONS@DF_STES_REVISIONS` (the editions file) on the OECD Data Explorer SDMX API (`https://sdmx.oecd.org/public/rest/`, no key). The fetch uses curl, waits 15 seconds between requests and retries when OECD answers 429 or 500. If the data changed, the workflow pushes a `refresh/<date>` branch and opens an issue rather than committing to main, because this README and the view descriptions quote dated figures: update them, fact-check any changed headline number, then merge. The build stops if the structure or the numbers stop making sense. To refresh by hand, run `node scripts/fetch.mjs` and `node scripts/build.mjs`.
+Living: a GitHub Actions workflow (`.github/workflows/update.yml`) re-fetches the source every month (17th) and rebuilds `data/`. Source endpoint: dataflows `OECD.SDD.STES:DSD_STES@DF_CLI` and `DSD_STES_REVISIONS@DF_STES_REVISIONS` (the editions file) on the OECD Data Explorer SDMX API (`https://sdmx.oecd.org/public/rest/`, no key). The fetch uses curl, waits 15 seconds between requests and retries when OECD answers 429 or 500. If the data changed and passes the checks, the workflow commits it to main and opens an issue, because this README quotes dated figures that then need updating. The build stops if the structure or the numbers stop making sense. To refresh by hand, run `node scripts/fetch.mjs` and `node scripts/build.mjs`.

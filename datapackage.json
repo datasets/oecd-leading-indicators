@@ -1,7 +1,7 @@
 {
   "name": "oecd-leading-indicators",
   "title": "Economic Leading Indicators and Business and Consumer Confidence (OECD)",
-  "description": "The OECD's leading indicator for China has fallen to its lowest since 2020, pointing to slower growth ahead, while the G7's points to growth above trend. Monthly leading indicators and business and consumer confidence for OECD countries and major economies, from the OECD.",
+  "description": "The OECD's leading indicator for China has fallen to its lowest since 2020, pointing to slower growth ahead, while the G7's points to activity above its long-term trend. Monthly leading indicators and business and consumer confidence for OECD countries and major economies, from the OECD.",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -61,17 +61,17 @@
     {
       "path": "data/cli-editions.csv",
       "name": "cli-editions",
-      "title": "OECD composite leading indicator as published in three monthly editions (November 2025, October 2026, November 2026)",
+      "title": "OECD composite leading indicator as published in three monthly editions (December 2025, November 2026, December 2026)",
       "mediatype": "text/csv",
       "format": "csv",
       "encoding": "utf-8",
       "schema": {
         "fields": [
-          { "name": "edition", "type": "string", "description": "OECD edition (YYYY-MM), the month in which the figures were published. Each edition's latest month is the month before the edition. 2026-11 is the edition in leading-indicators.csv. The 550 overlapping November 2026 edition values differ from the main file by at most 0.005 index points." },
+          { "name": "edition", "type": "string", "description": "OECD edition (YYYY-MM), the month in which the figures were published. Each edition's latest month is the month before the edition. 2026-12 is the edition in leading-indicators.csv. The 550 overlapping December 2026 edition values differ from the main file by at most 0.005 index points." },
           { "name": "area_code", "type": "string", "description": "OECD reference area code (as in leading-indicators)." },
           { "name": "area", "type": "string", "description": "Area name, from OECD's area codelist." },
           { "name": "area_type", "type": "string", "constraints": { "enum": ["country", "aggregate"] }, "description": "country or aggregate." },
-          { "name": "date", "type": "date", "description": "Month the value refers to (YYYY-MM-01). Covers the 13 months to the edition's latest month for 2025-11, and the 24 or 25 months from October 2024 for the 2026 editions." },
+          { "name": "date", "type": "date", "description": "Month the value refers to (YYYY-MM-01). Covers the 13 months to the edition's latest month for 2025-12, and the 24 or 25 months from November 2024 for the 2026 editions." },
           { "name": "cli", "type": "number", "unit": "index, long-term trend = 100", "description": "Composite leading indicator, amplitude adjusted, as published in that edition (OECD revisions dataflow, MEASURE=LI_AA), rounded by OECD to 2 decimals." }
         ],
         "primaryKey": ["edition", "area_code", "date"]

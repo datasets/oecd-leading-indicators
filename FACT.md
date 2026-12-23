@@ -1,5 +1,7 @@
 # Fact check: oecd-leading-indicators
 
+This check covers the November 2026 edition. The README now quotes the December 2026 edition; its counts use the same definitions, and the command below prints them for the current files.
+
 Claims (README "What stands out"): in October 2026 (latest month, November 2026 edition) the amplitude adjusted CLI was above 100 and higher than in September 2026 for 8 of the 17 countries with a CLI: Brazil, Canada, France, Germany, India, Türkiye, United Kingdom, United States. October 2025 on current figures: 10 of 17. October 2025 as published in the earlier edition (November 2025 edition, `cli-editions.csv`): 14 of 17. September 2026: 9 of 17 in the October 2026 edition, 7 of 17 in the November 2026 edition. October 2026 change: US +0.026, Canada +0.025 points.
 
 Also in README: 32,417 rows in `leading-indicators.csv`, 1,364 in `cli-editions.csv`; CLI 17 countries and 5 aggregates; business confidence 46 countries and 9 aggregates; consumer confidence 42 and 9; mean bci 99.99, mean cci 100.03 (see second command).
